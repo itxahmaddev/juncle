@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "description": "Free, open source junk cleaner and system booster for Windows (Tauri 2)",
   "license": "MIT",
